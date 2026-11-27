@@ -1,6 +1,6 @@
 # Speedball II: Brutal Deluxe — browser adaptation
 
-Open **[▶ Play](https://html-preview.github.io/?url=https://github.com/bielesibub/brutal-deluxe/main/index.html)** to play. It is a single self-contained HTML file: no installation, server, CDN, downloads or external media requests are needed.
+Open **[▶ Play](https://html-preview.github.io/?url=https://github.com/bielesibub/Brutal-Deluxe/main/index.html)** to play. It is a single self-contained HTML file: no installation, server, CDN, downloads or external media requests are needed.
 
 On load or refresh, the original Image Works / Bitmap Brothers opening credits appear before the title. Press **Start Game** (or Enter/Fire) to restart the introduction with browser audio unlocked. Fire skips to game selection. Choose **1 PLAYER GAME** for the original **SELECT MATCH** menu, then **LEAGUE** or **PRACTICE**. Practice enters the arena directly. **2 PLAYER GAME** opens local Exhibition setup. The separate **EXHIBITION** button starts the browser adaptation’s standalone solo match.
 
